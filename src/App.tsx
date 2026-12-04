@@ -5,6 +5,7 @@ import Hero from './components/Hero'
 import Clients from './components/Clients'
 import Services from './components/Services'
 import AISection from './components/AISection'
+import Omnichannel from './components/Omnichannel'
 import Process from './components/Process'
 import Stats from './components/Stats'
 import About from './components/About'
@@ -22,6 +23,7 @@ export default function App() {
           <Clients />
           <Services />
           <AISection />
+          <Omnichannel />
           <Process />
           <Stats />
           <About />

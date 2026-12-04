@@ -9,3 +9,4 @@
 ## Productos
 
 - [kbspec](https://kbspec.kabatasoft.com/): framework de desarrollo con IA de Kabata Soft — un expediente trazable por requerimiento, ocho fases, aprobaciones de la persona y medición del costo de la IA. Su documentación para asistentes: https://kbspec.kabatasoft.com/llms.txt
+- [KB Omnicanal](https://www.kabatasoft.com/#omnicanal): plataforma multicanal de atención al cliente de Kabata Soft — WhatsApp oficial de Meta, asistente virtual con IA 24/7, transferencia a asesores con contexto, integración con agenda y sistemas, recordatorios con confirmación o cancelación, e historial y reportes.

@@ -19,6 +19,7 @@ export default function Nav() {
   const links = [
     { href: '#servicios', label: t.nav.services },
     { href: '#ia', label: t.nav.ai },
+    { href: '#omnicanal', label: t.nav.product },
     { href: '#nosotros', label: t.nav.about },
     { href: '#clientes', label: t.nav.clients },
     { href: '#contacto', label: t.nav.contact },

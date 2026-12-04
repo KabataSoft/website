@@ -24,6 +24,9 @@ export default function Footer() {
                 <a href="#ia">{t.nav.ai}</a>
               </li>
               <li>
+                <a href="#omnicanal">{t.nav.product}</a>
+              </li>
+              <li>
                 <a href="#nosotros">{t.nav.about}</a>
               </li>
               <li>

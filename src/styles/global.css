@@ -255,6 +255,7 @@ button {
   font-weight: 500;
   color: var(--muted);
   transition: color 0.2s;
+  white-space: nowrap;
 }
 
 .nav-links a:hover {
@@ -311,6 +312,7 @@ button {
 }
 
 .nav-cta {
+  white-space: nowrap;
   font-size: 14px;
   font-weight: 600;
   padding: 10px 20px;
@@ -740,6 +742,152 @@ button {
   font-size: 15.5px;
 }
 
+/* ---------- Producto: KB Omnicanal ---------- */
+
+.omni-section {
+  border-top: 1px solid var(--line);
+  background: var(--bg-alt);
+}
+
+.omni-head {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 64px;
+  align-items: end;
+}
+
+.omni-head .section-intro {
+  margin-bottom: 28px;
+}
+
+.omni-flow {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  margin-top: 72px;
+}
+
+.omni-flow li {
+  position: relative;
+  padding: 46px 18px 0 0;
+}
+
+.omni-flow li::before {
+  content: '';
+  position: absolute;
+  top: 13px;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: var(--text);
+}
+
+.omni-flow li:first-child::before {
+  left: 13px;
+}
+
+.omni-flow li:last-child::before {
+  right: calc(100% - 13px);
+}
+
+.omni-dot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background: var(--bg-alt);
+  border: 2px solid var(--text);
+}
+
+.omni-flow li.is-key .omni-dot {
+  background: var(--accent);
+  border-color: var(--accent);
+  box-shadow: 0 0 0 6px var(--accent-soft);
+}
+
+.omni-flow h3 {
+  font-family: var(--font-display);
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 6px;
+}
+
+.omni-flow p {
+  color: var(--muted);
+  font-size: 14.5px;
+  line-height: 1.55;
+}
+
+.omni-subtitle {
+  font-family: var(--font-display);
+  font-size: 24px;
+  font-weight: 500;
+  margin-top: 88px;
+}
+
+.omni-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+  margin-top: 28px;
+}
+
+.omni-card {
+  border: 1px solid var(--card-border);
+  border-radius: 18px;
+  padding: 30px 28px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow-card);
+  transition: border-color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.omni-card:hover {
+  border-color: color-mix(in srgb, var(--accent) 40%, transparent);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+.omni-card .service-icon {
+  margin-bottom: 20px;
+}
+
+.omni-card h4 {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 500;
+  margin-bottom: 10px;
+}
+
+.omni-card p {
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.omni-note {
+  margin-top: 40px;
+  padding: 22px 26px;
+  border-left: 3px solid var(--accent);
+  background: var(--card-bg);
+  max-width: 860px;
+}
+
+.omni-note h4 {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-text);
+  margin-bottom: 8px;
+}
+
+.omni-note p {
+  color: var(--muted);
+  font-size: 15.5px;
+}
+
 /* ---------- Proceso ---------- */
 
 .process-grid {
@@ -1030,6 +1178,16 @@ button {
   .ai-accent {
     display: none;
   }
+
+  .nav-links {
+    gap: 20px;
+  }
+}
+
+@media (max-width: 1100px) and (min-width: 1001px) {
+  .nav-cta {
+    display: none;
+  }
 }
 
 @media (max-width: 1000px) {
@@ -1067,6 +1225,43 @@ button {
 }
 
 @media (max-width: 960px) {
+  .omni-head {
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .omni-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .omni-flow {
+    grid-template-columns: 1fr;
+    margin-top: 48px;
+  }
+
+  .omni-flow li {
+    padding: 0 0 26px 48px;
+  }
+
+  .omni-flow li::before {
+    top: 0;
+    bottom: 0;
+    left: 13px;
+    right: auto;
+    width: 2px;
+    height: auto;
+  }
+
+  .omni-flow li:first-child::before {
+    top: 14px;
+    left: 13px;
+  }
+
+  .omni-flow li:last-child::before {
+    right: auto;
+    bottom: calc(100% - 14px);
+  }
+
   .services-grid,
   .ai-grid,
   .about-grid,
@@ -1103,6 +1298,14 @@ button {
 @media (max-width: 760px) {
   .section {
     padding: 84px 0;
+  }
+
+  .omni-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .omni-subtitle {
+    margin-top: 56px;
   }
 
   .nav-cta {

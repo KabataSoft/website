@@ -6,6 +6,7 @@ const es = {
     ai: 'Enfoque IA',
     about: 'Nosotros',
     clients: 'Clientes',
+    product: 'Producto',
     contact: 'Contacto',
     cta: 'Conversemos',
     darkMode: 'Cambiar a modo oscuro',
@@ -67,6 +68,50 @@ const es = {
         desc: 'Modelos predictivos y tableros inteligentes que anticipan la demanda, detectan riesgos y revelan oportunidades antes que la competencia.',
       },
     ],
+  },
+  omni: {
+    eyebrow: 'Producto · KB Omnicanal',
+    title: 'Atención al cliente multicanal, con inteligencia artificial que resuelve y asesores que cierran.',
+    lede:
+      'KB Omnicanal reúne WhatsApp y sus demás canales en una sola plataforma. Un asistente virtual con IA atiende las 24 horas, responde las preguntas frecuentes y prepara cada solicitud para que su equipo solo tenga que confirmar. Se conecta con su agenda o sistema para consultar datos, enviar recordatorios y registrar confirmaciones y cancelaciones.',
+    cta: 'Solicitar una demostración',
+    flowLabel: 'Recorrido de cada cliente en KB Omnicanal',
+    flow: [
+      { title: 'El cliente escribe', desc: 'Por WhatsApp o cualquier canal conectado, a cualquier hora.' },
+      { title: 'Asistente con IA', desc: 'Responde con la información aprobada por su empresa.' },
+      { title: 'Prepara la solicitud', desc: 'Recoge los datos y consulta su sistema o agenda.' },
+      { title: 'Su asesor cierra', desc: 'Recibe la conversación con un resumen y continúa.' },
+      { title: 'Recordatorio', desc: 'Confirmar o cancelar se registra en su sistema.' },
+    ],
+    featuresTitle: 'Todo lo que incluye la plataforma',
+    features: [
+      {
+        title: 'WhatsApp oficial y multicanal',
+        desc: 'Conexión con la API oficial de WhatsApp de Meta, perfil de empresa verificado y plantillas aprobadas. Lista para sumar Messenger, Instagram, Telegram, chat web y correo en la misma bandeja.',
+      },
+      {
+        title: 'Asistente virtual con IA 24/7',
+        desc: 'Entiende lenguaje natural, responde solo con la información que su empresa aprueba, recoge los datos necesarios y transfiere a un asesor cuando hace falta.',
+      },
+      {
+        title: 'Asesores con todo el contexto',
+        desc: 'Bandeja compartida, asignación automática por turnos o equipos, transferencias, notas privadas, respuestas predefinidas, horario de atención y aplicación móvil.',
+      },
+      {
+        title: 'Integración con su agenda y sistemas',
+        desc: 'Consulta clientes, historial y disponibilidad mediante API para que el asesor reciba la solicitud lista, con un resumen y opciones para responder.',
+      },
+      {
+        title: 'Recordatorios con confirmación',
+        desc: 'Recordatorios automáticos por WhatsApp y correo con botones para confirmar o cancelar. Cada respuesta se registra en su sistema sin intervención manual.',
+      },
+      {
+        title: 'Historial y reportes',
+        desc: 'Perfil e historial completo de cada cliente, conversaciones por canal y por hora, tiempos de respuesta, desempeño por asesor, y confirmaciones y cancelaciones.',
+      },
+    ],
+    noteTitle: 'Implementación y servicio',
+    note: 'Implementación en unas 8 semanas: registro de la empresa en Meta, configuración, integración con sus sistemas y capacitación. El servicio mensual incluye infraestructura dedicada, inteligencia artificial, mantenimiento y soporte.',
   },
   process: {
     eyebrow: 'Cómo trabajamos',
@@ -147,6 +192,7 @@ const en: typeof es = {
     ai: 'AI Focus',
     about: 'About',
     clients: 'Clients',
+    product: 'Product',
     contact: 'Contact',
     cta: "Let's talk",
     darkMode: 'Switch to dark mode',
@@ -208,6 +254,50 @@ const en: typeof es = {
         desc: 'Predictive models and intelligent dashboards that anticipate demand, detect risk and reveal opportunities before your competition.',
       },
     ],
+  },
+  omni: {
+    eyebrow: 'Product · KB Omnichannel',
+    title: 'Multichannel customer service, with AI that resolves and advisors who close.',
+    lede:
+      'KB Omnichannel brings WhatsApp and your other channels into a single platform. An AI virtual assistant works around the clock, answers frequently asked questions and prepares every request so your team only has to confirm. It connects to your calendar or system to look up data, send reminders and record confirmations and cancellations.',
+    cta: 'Request a demo',
+    flowLabel: 'Each customer’s journey through KB Omnichannel',
+    flow: [
+      { title: 'The customer writes', desc: 'On WhatsApp or any connected channel, at any time.' },
+      { title: 'AI assistant', desc: 'Answers with the information your company has approved.' },
+      { title: 'Prepares the request', desc: 'Collects the data and checks your system or calendar.' },
+      { title: 'Your advisor closes', desc: 'Receives the conversation with a summary and takes over.' },
+      { title: 'Reminder', desc: 'Confirming or cancelling is recorded in your system.' },
+    ],
+    featuresTitle: 'Everything the platform includes',
+    features: [
+      {
+        title: 'Official WhatsApp and multichannel',
+        desc: 'Connection to Meta’s official WhatsApp API, a verified business profile and approved templates. Ready to add Messenger, Instagram, Telegram, web chat and email to the same inbox.',
+      },
+      {
+        title: '24/7 AI virtual assistant',
+        desc: 'Understands natural language, answers only with the information your company approves, collects the data it needs and hands over to an advisor when required.',
+      },
+      {
+        title: 'Advisors with full context',
+        desc: 'Shared inbox, automatic assignment by rotation or team, transfers, private notes, canned responses, business hours and a mobile app.',
+      },
+      {
+        title: 'Integration with your calendar and systems',
+        desc: 'Looks up customers, history and availability through APIs, so the advisor receives a ready request with a summary and options to reply.',
+      },
+      {
+        title: 'Reminders with confirmation',
+        desc: 'Automatic WhatsApp and email reminders with buttons to confirm or cancel. Every answer is recorded in your system with no manual work.',
+      },
+      {
+        title: 'History and reports',
+        desc: 'Full profile and history for every customer, conversations by channel and hour, response times, advisor performance, and confirmations and cancellations.',
+      },
+    ],
+    noteTitle: 'Implementation and service',
+    note: 'Implementation in about 8 weeks: business registration with Meta, setup, integration with your systems and training. The monthly service includes dedicated infrastructure, artificial intelligence, maintenance and support.',
   },
   process: {
     eyebrow: 'How we work',
